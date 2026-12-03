@@ -1,0 +1,10 @@
+{
+  "description": "Helps Pune Metro passengers, especially deaf and hard-of-hearing riders, follow live translated announcements with captions, vibration alerts, and clear journey updates.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

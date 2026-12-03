@@ -1,0 +1,51 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.*
+
+# Next.js & build outputs
+.next/
+out/
+dist/
+build/
+.cache/
+
+# TypeScript
+*.tsbuildinfo
+tsconfig.tsbuildinfo
+next-env.d.ts
+
+# Environment variables & secrets (keep .env.example committed)
+.env*
+!.env.example
+*.pem
+
+# Testing & coverage (keep test-fixtures/ committed)
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+coverage/
+
+# Logs & temp files
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*-debug.log*
+.tmp-*
+.claude-replay.*
+
+# OS & editors
+.DS_Store
+Thumbs.db
+.idea/
+*.swp
+*.swo
+
+# Platform-managed state
+/.figma/design-context/
+/.plugins/
+/.opencode-skills/
